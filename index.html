@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>스도쿠 연습</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <header class="top-bar">
+      <div class="title-row">
+        <h1>스도쿠 연습</h1>
+      </div>
+      <div class="difficulty" role="group" aria-label="난이도 선택">
+        <button type="button" class="difficulty-btn" data-difficulty="easy">하</button>
+        <button type="button" class="difficulty-btn" data-difficulty="medium">중</button>
+        <button type="button" class="difficulty-btn" data-difficulty="hard">상</button>
+      </div>
+      <div class="controls">
+        <button type="button" id="new-puzzle">새 문제</button>
+        <button type="button" id="check-puzzle">정답 확인</button>
+        <button type="button" id="toggle-note" class="secondary" aria-pressed="false">메모 모드</button>
+        <button type="button" id="reset-puzzle" class="secondary">초기화</button>
+        <button type="button" id="solve-puzzle" class="secondary">해답 보기</button>
+      </div>
+    </header>
+
+    <section class="board-wrapper">
+      <div class="board" aria-label="스도쿠 보드" role="application"></div>
+      <div class="celebration" id="celebration" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span>
+      </div>
+    </section>
+
+    <section class="info">
+      <div class="status-row">
+        <p id="status" aria-live="polite"></p>
+        <a class="home-link" href="../index.html" aria-label="처음 화면으로">← 홈으로</a>
+      </div>
+      <div class="legend">
+        <span class="legend-item fixed">주어진 숫자</span>
+        <span class="legend-item editable">입력 칸</span>
+        <span class="legend-item error">오류</span>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
